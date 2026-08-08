@@ -1,0 +1,7 @@
+INVITE sip:15550000003@lab.example SIP/2.0
+Call-ID: synthetic-timeout-408
+CSeq: 1 INVITE
+
+SIP/2.0 408 Request Timeout
+Call-ID: synthetic-timeout-408
+CSeq: 1 INVITE

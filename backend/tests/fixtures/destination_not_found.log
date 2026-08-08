@@ -1,0 +1,12 @@
+INVITE sip:15550000001@lab.example SIP/2.0
+Call-ID: synthetic-route-404
+CSeq: 1 INVITE
+Max-Forwards: 70
+
+SIP/2.0 100 Trying
+Call-ID: synthetic-route-404
+CSeq: 1 INVITE
+
+SIP/2.0 404 Not Found
+Call-ID: synthetic-route-404
+CSeq: 1 INVITE

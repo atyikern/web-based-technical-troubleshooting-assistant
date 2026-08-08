@@ -1,0 +1,15 @@
+INVITE sip:15550000999@edge.lab.example SIP/2.0
+Via: SIP/2.0/UDP caller.lab.example;branch=z9hG4bK-synthetic-failure
+From: <sip:15550000100@lab.example>;tag=synthetic-from
+To: <sip:15550000999@lab.example>
+Call-ID: sample-failed-route
+CSeq: 1 INVITE
+Max-Forwards: 70
+
+SIP/2.0 100 Trying
+Call-ID: sample-failed-route
+CSeq: 1 INVITE
+
+SIP/2.0 404 Not Found
+Call-ID: sample-failed-route
+CSeq: 1 INVITE
