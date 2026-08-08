@@ -1,0 +1,19 @@
+INVITE sip:15550000101@edge.lab.example SIP/2.0
+Via: SIP/2.0/UDP caller.lab.example;branch=z9hG4bK-synthetic-success
+From: <sip:15550000100@lab.example>;tag=synthetic-from
+To: <sip:15550000101@lab.example>
+Call-ID: sample-successful-call
+CSeq: 1 INVITE
+Max-Forwards: 70
+
+SIP/2.0 100 Trying
+Call-ID: sample-successful-call
+CSeq: 1 INVITE
+
+SIP/2.0 180 Ringing
+Call-ID: sample-successful-call
+CSeq: 1 INVITE
+
+SIP/2.0 200 OK
+Call-ID: sample-successful-call
+CSeq: 1 INVITE

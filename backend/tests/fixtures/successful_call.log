@@ -1,0 +1,11 @@
+INVITE sip:15550000005@lab.example SIP/2.0
+Call-ID: synthetic-success-200
+CSeq: 1 INVITE
+
+SIP/2.0 100 Trying
+Call-ID: synthetic-success-200
+CSeq: 1 INVITE
+
+SIP/2.0 200 OK
+Call-ID: synthetic-success-200
+CSeq: 1 INVITE

@@ -1,0 +1,8 @@
+INVITE sip:15550000004@lab.example SIP/2.0
+Call-ID: synthetic-loop-483
+CSeq: 1 INVITE
+Max-Forwards: 0
+
+SIP/2.0 483 Too Many Hops
+Call-ID: synthetic-loop-483
+CSeq: 1 INVITE

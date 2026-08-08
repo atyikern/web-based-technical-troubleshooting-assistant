@@ -1,0 +1,16 @@
+REGISTER sip:lab.example SIP/2.0
+Call-ID: synthetic-auth-001
+CSeq: 1 REGISTER
+
+SIP/2.0 401 Unauthorized
+Call-ID: synthetic-auth-001
+CSeq: 1 REGISTER
+
+REGISTER sip:lab.example SIP/2.0
+Call-ID: synthetic-auth-001
+CSeq: 2 REGISTER
+Authorization: Digest username="synthetic-user", realm="lab.example", response="redacted"
+
+SIP/2.0 401 Unauthorized
+Call-ID: synthetic-auth-001
+CSeq: 2 REGISTER

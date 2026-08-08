@@ -1,0 +1,8 @@
+INVITE sip:15550000002@lab.example SIP/2.0
+Call-ID: synthetic-route-403
+CSeq: 1 INVITE
+
+SIP/2.0 403 Forbidden
+Call-ID: synthetic-route-403
+CSeq: 1 INVITE
+Reason: SIP;cause=403;text="Synthetic policy rejection"
